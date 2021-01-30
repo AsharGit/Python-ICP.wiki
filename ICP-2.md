@@ -12,7 +12,7 @@ For this ICP we used lists, loops and file input/output in Python. The ICP was d
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-2/zero%20code.png)
 ## The output:
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-2/zero%20output.png)
-## The final task asks us to read a text file and to make a total of specific word count. Print the result to console and add the result back to the text file. For this task I used for loop and file read and append functions. Here is the code:
+## The final task asks us to read a text file and to make a total of specific word count. Print the result to console and add the result back to the text file. For this task I used for loop and file read, split, and append functions. Here is the code:
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-2/file%20code.png)
 ## The output:
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-2/file%20output.png)
