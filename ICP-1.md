@@ -1,6 +1,8 @@
 Welcome to the Python-ICP-1 wiki!
 
 For this ICP we were asked to write about the difference between Python 2 and Python 3 and write small programs to get us familiar with Python.
+
+**Video for this ICP: https://youtu.be/LpRvztUm4HM**
 ## The difference between Python 2 and Python 3:
 ![Difference](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-1/Python%20difference.png)
 ## Get input word from user, remove 2 characters and then reverse the word:
