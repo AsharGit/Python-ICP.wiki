@@ -4,17 +4,16 @@ This ICP is an introduction to Deep Learning algorithms. The ICP was divided int
 
 **Video for this ICP: https://youtu.be/uOI0CpbPKpI**
 
-## The first task asks us to create a class of employee and assign functions to be able to find the number of employees and average salary of all employees. We also used inheritance to create a full time employee class. The code is shown below:
-![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-3/employee%20code.png)
+## The first task asks us to read a csv file about Titanic survivors and see if there is a correlation between sex and survival. The code is shown below:
+![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-4/correlation%20code.png)
+## The output, it can be seen that there is a strong correlation between sex and survival as there was a 74% chance of survival for a female passenger as compared to 18% for a male passenger:
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-4/correlation%20output.png)
+## The second task asks us to use the Naive Bayes algorithm on a dataset and then use the data set to train and test data points and see how accurate we are. The code for this is shown down here. 
+![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-4/nb%20code.png)
 ## The output:
-![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-3/employee%20output.png)
-## The second task asks us to use request and BeautifulSoup library to create a web scraper so we can go through websites and collect data. For this ICP we collected all links present in the Wikipedia page of Deep Learning and then storing them in a file.
-![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-3/webscraper%20code.png)
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-4/nb%20report.png)
+## The final task is the same as the last task but with a Linear SVM algorithm, the rest of the code is the same:
+![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-4/svm%20code.png)
 ## The output:
-![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-3/webscraper%20output.png)
-## The text file which had 2000+ links:
-![Text](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-3/webscraper%20txt.png)
-## The final task requires the use of numpy library to create and modify arrays. The task here was to create a 20 float array and then modify it into a 4 X 5 matrix. Then we find the max value in each row and replace it with a 0. The code is shown below:
-![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-3/numpy%20code.png)
-## The output:
-![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-3/numpy%20output.png)
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-4/svm%20report.png)
+## The final conclusion that we get from using these two algorithms is that Naive Bayes produced more accurate results than Linear SVM on this dataset.
