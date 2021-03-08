@@ -8,9 +8,10 @@ This ICP we use natural language processing
 ### We can use the same code as NB and simply replace it with SVM to get our result and as shown below our accuracy improved.
 ### We also modify tfidfVector to use bigram to get decreased accuracy score.
 ### Finally the tfidfVector is modified again to use stop words which gives us our most accurate score yet
-![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/.png)
+![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/score%20comparison.png)
 
 ## Second task of this ICP is to use different types of processing on our sample text
 ### We used Tokenization, POS tagging, Stemming, Lemmatization, Trigram and NER on text we scraped from Wikipedia and put into a text file.
-![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/.png)
-
+![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/tokenization.png)
+![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/tokenization.png)
+![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/tokenization.png)
