@@ -2,7 +2,7 @@ Welcome to the Python-ICP-7 wiki!
 
 This ICP we use natural language processing
 
-**Video for this ICP: **
+**Video for this ICP: https://youtu.be/aEehtGmP2l0**
 
 ## The first task for this ICP is to replace the Naive Bayles classifier with SVM.
 ### We can use the same code as NB and simply replace it with SVM to get our result and as shown below our accuracy improved.
