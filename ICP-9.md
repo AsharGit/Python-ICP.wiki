@@ -1,8 +1,8 @@
-Welcome to the Python-ICP-8 wiki!
+Welcome to the Python-ICP-9 wiki!
 
 This ICP we learn to use Neural Networks for image classification
 
-**Video for this ICP: **
+**Video for this ICP: https://youtu.be/nqpAKpNawQs**
 
 ## The first task for this ICP is to plot our accuracy and loss
 ### For this we plot and compare val_accuracy with accuracy in our training and testing data and do the same with loss
