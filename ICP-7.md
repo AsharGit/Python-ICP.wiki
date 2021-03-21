@@ -14,6 +14,7 @@ This ICP we use natural language processing
 ### We used Tokenization, POS tagging, Stemming, Lemmatization, Trigram and NER on text we scraped from Wikipedia and put into a text file.
 ### The code is similar for all these classifications but the way they affect the text is different as shown below
 ## Tokenization
+### Here we tokenize the stream of text into word and sentences and print using loops
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/tokenization.png)
 ### Output
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputtokenw.png)
@@ -23,7 +24,6 @@ This ICP we use natural language processing
 ### Output
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputpos.png)
 ## Stemming
-### Here we tokenize the stream of text into word and sentences and print using loops
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/stemming.png)
 ### Output
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputstem.png)
@@ -32,6 +32,7 @@ This ICP we use natural language processing
 ### Output
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputlem.png)
 ## Trigram
+### Words are grouped in a set of 3 and printed using a loop
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/trigram.png)
 ### Output
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputtrigram.png)
