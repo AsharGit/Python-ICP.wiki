@@ -12,6 +12,7 @@ This ICP we use natural language processing
 
 ## Second task of this ICP is to use different types of processing on our sample text
 ### We used Tokenization, POS tagging, Stemming, Lemmatization, Trigram and NER on text we scraped from Wikipedia and put into a text file.
+### The code is similar for all these classifications but the way they affect the text is different as shown below
 ## Tokenization
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/tokenization.png)
 ### Output
@@ -22,6 +23,7 @@ This ICP we use natural language processing
 ### Output
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputpos.png)
 ## Stemming
+### Here we tokenize the stream of text into word and sentences and print using loops
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/stemming.png)
 ### Output
 ![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputstem.png)
