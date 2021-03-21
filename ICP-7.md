@@ -14,13 +14,26 @@ This ICP we use natural language processing
 ### We used Tokenization, POS tagging, Stemming, Lemmatization, Trigram and NER on text we scraped from Wikipedia and put into a text file.
 ## Tokenization
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/tokenization.png)
+### Output
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputtokenw.png)
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputtokens.png)
 ## Part-of-speech tagging (POS)
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/pos%20tagging.png)
+### Output
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputpos.png)
 ## Stemming
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/stemming.png)
+### Output
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputstem.png)
 ## Lemmatization
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/lemmatization.png)
+### Output
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputlem.png)
 ## Trigram
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/trigram.png)
+### Output
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputtrigram.png)
 ## Named-entity recognition (NER)
 ![Code](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/ner.png)
+### Output
+![Output](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-7/outputner.png)
