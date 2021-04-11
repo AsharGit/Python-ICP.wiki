@@ -9,6 +9,20 @@ We also have a bonus question that asks us to plot our accuracy and loss
 The goal of this ICP is to get familiar with embedding layers and use them for word embedding
 
 ## c. Design/ implementation(include screenshots with explanations)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/initial.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/mistakes.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/nnetwork.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/embedcode.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/embedcode2.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/embedding.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/plotcode.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/acc.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/loss.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/newsgroupcode.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/newsgroupcode2.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/newsgroupoutput.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/accnews.png)
+![](https://github.com/AsharGit/Python-ICP/blob/main/Screenshots/ICP-10/lossnews.png)
 
 ## d. Video link
 https://youtu.be/2zUB9WWFRwU
